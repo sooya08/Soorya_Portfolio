@@ -1,23 +1,79 @@
+
 {% extends "base.html" %}
 {% block title %}Work{% endblock %}
+
 {% block content %}
+
 <section>
-  <div class="sm">Internship and education</div><h2>Work.</h2>
+  <div class="sm">Internship and education</div>
+  <h2>Work.</h2>
+
   <div class="tl">
-    <div class="tilt it"><h3>Web Development Intern</h3><small>DigiDARA Technologies Pvt. Ltd.</small>
-      <p>Built responsive frontend components with HTML, CSS and Bootstrap, and helped with backend logic and testing in Python.</p></div>
-    <div class="tilt it"><h3>B.Sc. Computer Science</h3><small>Alagappa Government Arts College, Karaikudi · 2023 – 2026 </small>
-      <p>71% so far, with a focus on software development, backend systems and web technologies.</p></div>
-    <div class="tilt it"><h3>Highlights</h3><small>Projects</small>
-      <p>AirGuardian predicts AQI with 85% accuracy. Faculty Publication Tracker manages 500+ publication records.</p></div>
+
+    <!-- M.Sc. Education -->
+    <div class="tilt it">
+      <h3>M.Sc. Computer Science</h3>
+      <small>Alagappa University · 2026 – 2028</small>
+      <p>
+        Currently pursuing postgraduate studies in Computer Science,
+        strengthening my knowledge of programming, advanced computing,
+        software development and emerging technologies.
+        Expected graduation: May 2028.
+      </p>
+    </div>
+
+    <!-- B.Sc. Education -->
+    <div class="tilt it">
+      <h3>B.Sc. Computer Science</h3>
+      <small>Alagappa Government Arts College, Karaikudi</small>
+      <p>
+        Completed my undergraduate degree with 69%.
+        Relevant coursework includes Artificial Intelligence,
+        Introduction to Data Science, Data Structures and Algorithms.
+      </p>
+    </div>
+
+    <!-- Internship -->
+    <div class="tilt it">
+      <h3>Web Development Intern</h3>
+      <small>DigiDARA Technologies Pvt. Ltd. · May – June 2025</small>
+      <p>
+        Gained practical experience in web development using Python,
+        Flask, HTML, CSS, Bootstrap and SQL. Independently developed
+        a Faculty Publication Tracker as part of my internship work.
+      </p>
+    </div>
+
+    <!-- Project Highlights -->
+    <div class="tilt it">
+      <h3>Project Highlights</h3>
+      <small>Academic and Personal Projects</small>
+      <p>
+        Developed AirGuardian, an Air Quality Index prediction system
+        using machine learning, and a Bitcoin Price Prediction
+        application using XGBoost and Flask. Also developed a
+        Faculty Publication Tracker using Python and Flask.
+      </p>
+    </div>
+
   </div>
 </section>
+
 <section>
-  <div class="sm">Proof of learning</div><h2>Certifications.</h2>
+  <div class="sm">Proof of learning</div>
+  <h2>Certifications.</h2>
+
   <div class="grid">
     {% for c in certs %}
-    <div class="stage rv"><div class="tilt" data-t><div class="ico">{{ c[0] }}</div><h3>{{ c[1] }}</h3><p>{{ c[2] }}</p></div></div>
+    <div class="stage rv">
+      <div class="tilt" data-t>
+        <div class="ico">{{ c[0] }}</div>
+        <h3>{{ c[1] }}</h3>
+        <p>{{ c[2] }}</p>
+      </div>
+    </div>
     {% endfor %}
   </div>
 </section>
+
 {% endblock %}
