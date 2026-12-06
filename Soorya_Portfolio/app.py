@@ -24,7 +24,7 @@ logging.basicConfig(level=logging.INFO)
 
 SKILLS = [
     "Python", "Java", "C", "C++", "HTML5", "CSS3", "Bootstrap",
-    "JS", "Flask", "MySQL", "SQLite", "Git", "GitHub", "VS Code"," Anti-Gravity"
+    "JS", "Flask", "MySQL", "SQLite", "Git", "GitHub", "VS Code"
 ]
 
 CERTS = [
